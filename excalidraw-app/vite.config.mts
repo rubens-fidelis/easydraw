@@ -273,7 +273,7 @@ export default defineConfig(({ mode }) => {
     },
     plugins: [
       Sitemap({
-        hostname: "https://excalidraw.com",
+        hostname: "http://localhost:3001",
         outDir: "build",
         exclude: ["/404"],
         changefreq: "monthly",
@@ -407,10 +407,10 @@ export default defineConfig(({ mode }) => {
           maximumFileSizeToCacheInBytes: 2.3 * 1024 ** 2, // 2.3MB
         },
         manifest: {
-          short_name: "Excalidraw",
-          name: "Excalidraw",
+          short_name: "Easydraw",
+          name: "Easydraw",
           description:
-            "Excalidraw is a whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them.",
+            "Easydraw is a personal whiteboard for sketching diagrams with a hand-drawn feel.",
           icons: [
             {
               src: "android-chrome-192x192.png",
